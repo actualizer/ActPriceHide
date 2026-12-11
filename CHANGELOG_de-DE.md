@@ -1,3 +1,8 @@
+# 1.6.4
+
+- Die Service-Definitionen sind von XML auf PHP umgestellt, weil Shopware 6.8 keine XML-Konfiguration mehr lädt. Am Verhalten ändert sich nichts.
+- Getestet mit Shopware 6.7.17.0.
+
 # 1.6.3
 
 - Das Rabatt-Badge in Produktlisten und Slidern wird ausgeblendet, solange Preise versteckt sind, auch Rabatt-Badges anderer Erweiterungen, die im Badge-Block des Cores rendern. Die Badges "Neu" und "Topseller" bleiben.

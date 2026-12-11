@@ -4,7 +4,7 @@ A Shopware 6 plugin that provides advanced price visibility control and purchase
 
 ## Requirements
 
-- Shopware `>=6.7.1 <6.8.0`, tested with 6.7.16.0
+- Shopware `>=6.7.1 <6.8.0`, tested with 6.7.17.0
 - PHP 8.4 or higher
 
 ## Features

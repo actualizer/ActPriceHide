@@ -1,3 +1,8 @@
+# 1.6.4
+
+- Service definitions moved from XML to PHP, because Shopware 6.8 no longer loads XML configuration. Nothing changes in behaviour.
+- Tested with Shopware 6.7.17.0.
+
 # 1.6.3
 
 - The discount badge in product listings and sliders is hidden while prices are hidden, including discount badges of other extensions that render inside the core badge block. The new and topseller badges stay.
