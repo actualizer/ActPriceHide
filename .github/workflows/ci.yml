@@ -40,7 +40,7 @@ jobs:
           exclude: php-cs-fixer,prettier
 
   tests:
-    name: PHPStan & PHPUnit (Shopware 6.7.16.0)
+    name: PHPStan & PHPUnit (Shopware 6.7.17.1)
     runs-on: ubuntu-latest
     steps:
       # Checks out Shopware to the workspace root and this repository to
@@ -49,7 +49,7 @@ jobs:
         uses: shopware/github-actions/setup-extension@main
         with:
           extensionName: ActPriceHide
-          shopwareVersion: v6.7.16.0
+          shopwareVersion: v6.7.17.1
           phpVersion: '8.4'
           # Advisories on Shopware's own dependencies would block this throwaway test install.
           allow-insecure-versions: 'true'
